@@ -156,7 +156,7 @@ export default async function HomePage() {
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#555]">Let’s collaborate</p>
             <h2 className="mt-3 font-display text-3xl font-extrabold sm:text-4xl text-[#111]">Partner with me to scale your commercial footprint.</h2>
-            <p className="mt-4 max-w-3xl text-lg leading-8 text-[#555]">Whether you are looking to expand your market presence, streamline your sales pipeline, or forge high-value partnerships, let's connect and build your next growth opportunity.</p>
+            <p className="mt-4 max-w-3xl text-lg leading-8 text-[#555]">Whether you are looking to expand your market presence, streamline your sales pipeline, or forge high-value partnerships, let&apos;s connect and build your next growth opportunity.</p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row lg:flex-col">
             <ButtonLink href="/contact" variant="gold">Let’s Connect</ButtonLink>
